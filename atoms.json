@@ -4,7 +4,7 @@
       "id": "model-tuning",
       "kind": "skill",
       "version": "1",
-      "cost": 1289,
+      "cost": 1312,
       "depends_on": [],
       "payload": {
         "path": "skills/model-tuning/SKILL.md",
@@ -85,7 +85,7 @@
       "id": "petbox-node-authoring",
       "kind": "skill",
       "version": "1",
-      "cost": 3382,
+      "cost": 3374,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-node-authoring/SKILL.md",
