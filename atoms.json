@@ -34,7 +34,7 @@
       "id": "petbox-agent-factory",
       "kind": "skill",
       "version": "1",
-      "cost": 1067,
+      "cost": 1132,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-agent-factory/SKILL.md",
@@ -103,7 +103,7 @@
       "id": "petbox-profile-adoption",
       "kind": "skill",
       "version": "1",
-      "cost": 5099,
+      "cost": 5891,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-profile-adoption/SKILL.md",
