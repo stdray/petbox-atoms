@@ -1,0 +1,14 @@
+{
+  "name": "minimal",
+  "version": "1",
+  "atoms": {
+    "roles": ["orchestrator", "worker", "explore"],
+    "skills": ["petbox-methodology"],
+    "chains": [],
+    "protocol": "full",
+    "delivery": ["roles", "skills", "gitignore"],
+    "mcp": []
+  },
+  "overrides": {},
+  "bindings": {}
+}

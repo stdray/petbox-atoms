@@ -1,0 +1,14 @@
+{
+  "name": "full",
+  "version": "1",
+  "atoms": {
+    "roles": ["orchestrator", "worker", "worker-highstakes", "reserve", "explore"],
+    "skills": ["petbox", "petbox-methodology", "petbox-write-economy", "petbox-node-authoring"],
+    "chains": [],
+    "protocol": "full",
+    "delivery": ["roles", "skills", "gitignore"],
+    "mcp": ["mcp"]
+  },
+  "overrides": {},
+  "bindings": {}
+}

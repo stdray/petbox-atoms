@@ -1,0 +1,125 @@
+{
+  "atoms": [
+    {
+      "id": "petbox",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1746,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox/SKILL.md",
+        "description": "Shared task boards, memory and session plans for this project via the PetBox MCP server (server name `petbox`). Use to record/read plans, durable notes and working-session state for {{PROJECT}} development.",
+        "digestMode": "auto",
+        "needsWorkspace": true
+      }
+    },
+    {
+      "id": "petbox-agent-factory",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1067,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-agent-factory/SKILL.md",
+        "description": "On-demand compile of per-harness agent artifacts from portable PetBox definitions + local role→model bindings. Use after role/profile changes — not every session; never invent models; never put this procedure into canon. Owner-triggered: it applies when the owner names it directly or explicitly asks for this process — the model may call it then, but the trigger is that explicit request, never an automatic routine.",
+        "digestMode": "manual",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-analysis-workspace",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1682,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-analysis-workspace/SKILL.md",
+        "description": "Run a voluminous, multi-part investigation (a cross-cutting audit, a large refactor survey, \"what's the state of X across the codebase\") as staged files in an external working folder instead of hundreds of MCP/tool calls or a sprawling chat transcript. Use when the task has multiple independent areas to cover, needs a fan-out of several subagents, or would otherwise blow the context budget re-deriving the same ground truth repeatedly. Not for a small task, a single file, or a short question — see \"When not to use this\" below. Owner-triggered: it applies when the owner names it directly or explicitly asks for this process — the model may call it then, but the trigger is that explicit request, never an automatic routine.",
+        "digestMode": "manual",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-factory-run",
+      "kind": "skill",
+      "version": "1",
+      "cost": 2996,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-factory-run/SKILL.md",
+        "description": "Run a batch of already-written task statements to completion in one unattended pass — fan out one implementer per task into its own worktree, merge sequentially, gate the combined tree, deploy, verify on the live stand, close the cards. Use when several prepared, mostly independent tasks must all land (a folder of session briefs, a set of accepted work cards, \"прогони всё это\"), especially when the owner will be away and the orchestrator must keep going alone. Not for a single task, for exploratory work, or for tasks that mostly touch the same files — see \"When not to use this\". Owner-triggered: it applies when the owner names it directly or explicitly asks for this process — the model may call it then, but the trigger is that explicit request, never an automatic routine.",
+        "digestMode": "manual",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-methodology",
+      "kind": "skill",
+      "version": "1",
+      "cost": 2721,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-methodology/SKILL.md",
+        "description": "Learn THIS project's actual task-methodology (if any) before creating or moving nodes on its idea/spec/work/intake boards. Use before writing an idea, defining a spec node, opening a work task, or triaging intake. The gate rules — which boards exist, which transitions are blocked, which artifacts or links a gate requires — are PROJECT-SPECIFIC and fetched at runtime here, never assumed from another project.",
+        "digestMode": "auto",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-node-authoring",
+      "kind": "skill",
+      "version": "1",
+      "cost": 3382,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-node-authoring/SKILL.md",
+        "description": "How to structure the BODY of a {{PROJECT}} node or comment so a person reads it, not an agent. Use before writing any node/comment body longer than a couple of lines, and before reaching for a diagram. The formatting conventions, the callout syntax, and the actual test for whether a diagram earns its place all live in the skill body — open it before writing, don't answer from this description alone. Ships a zero-dependency validator to self-check a draft body before you write it. The same authoring rules also cover a standalone explainer/cheatsheet PAGE rendered to one HTML file (see the standalone-page subsection in (f)) — use it when the ask is \"make a page/explainer/preview\" rather than a board artifact.",
+        "digestMode": "auto",
+        "needsWorkspace": false,
+        "extraFiles": [
+          "page-render.mjs",
+          "validate-body.mjs"
+        ]
+      }
+    },
+    {
+      "id": "petbox-profile-adoption",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1859,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-profile-adoption/SKILL.md",
+        "description": "Walk the owner through choosing an atom profile — which kit roles, skills, protocol mode and delivery components to adopt, with a preview of what each atom costs and where it lands. Use when the owner asks to slim down, customize or share what petbox-wire delivers, mentions atoms/profiles/catalogs/overlay, or wants a reviewed subset instead of the full kit. This skill only SELECTS and VALIDATES a profile; the mechanisms it drives are `profile save/show`, `doctor --profile`, `apply --profile --dry-run` and (on the owner's explicit confirm) a real `apply --profile`.",
+        "digestMode": "manual",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-second-reading",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1597,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-second-reading/SKILL.md",
+        "description": "Use before spawning a worker on an ask that names an alternative or a range (\"or\", \"either\", \"however much is reasonable\", \"at least\"), the moment you notice you already picked one path among several, or when the owner calls it directly. A blind second reading of deliverables and open choices, checked against your own sealed reading before any plan or diff exists.",
+        "digestMode": "manual",
+        "needsWorkspace": false
+      }
+    },
+    {
+      "id": "petbox-write-economy",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1691,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/petbox-write-economy/SKILL.md",
+        "description": "Pay for the CHANGE you are making, not for the whole text. Use before any tasks_upsert / comments_upsert / memory_remember / memory_upsert / session_append call whose body is more than a few lines, and before any read that only needs headers or a couple of known keys. The actual mechanism — which technique applies and the exact call shape — lives in the skill body; open it before writing the call, don't answer from this description alone.",
+        "digestMode": "auto",
+        "needsWorkspace": false
+      }
+    }
+  ]
+}
