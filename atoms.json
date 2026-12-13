@@ -103,11 +103,11 @@
       "id": "petbox-profile-adoption",
       "kind": "skill",
       "version": "1",
-      "cost": 5891,
+      "cost": 5893,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-profile-adoption/SKILL.md",
-        "description": "Walk the owner through choosing an atom profile — which kit roles, skills, protocol mode and delivery components to adopt, with a preview of what each atom costs and where it lands. Use when the owner asks to slim down, customize or share what petbox-wire delivers, mentions atoms/profiles/catalogs/overlay, wants a reviewed subset instead of the full kit, or says in plain words «давай настроим профиль, что у нас вообще есть» on a machine where PetBox is already wired but no profiles exist yet (the guided main flow, §0). This skill only SELECTS and VALIDATES a profile; the mechanisms it drives are `profile save/show`, `doctor --profile`, `apply --profile --dry-run` and (on the owner's explicit confirm) a real `apply --profile`.",
+        "description": "Walk the owner through choosing an atom profile — which kit roles, skills, protocol mode and delivery components to adopt, with a preview of what each atom costs and where it lands. Use when the owner asks to slim down, customize or share what petbox-wire delivers, mentions atoms/profiles/catalogs/overlay, wants a reviewed subset instead of the full kit, or says in plain words «let's set up a profile, what do we actually have» on a machine where PetBox is already wired but no profiles exist yet (the guided main flow, §0). This skill only SELECTS and VALIDATES a profile; the mechanisms it drives are `profile save/show`, `doctor --profile`, `apply --profile --dry-run` and (on the owner's explicit confirm) a real `apply --profile`.",
         "digestMode": "manual",
         "needsWorkspace": false
       }
