@@ -1,6 +1,22 @@
 {
   "atoms": [
     {
+      "id": "model-tuning",
+      "kind": "skill",
+      "version": "1",
+      "cost": 1289,
+      "depends_on": [],
+      "payload": {
+        "path": "skills/model-tuning/SKILL.md",
+        "description": "Collect pi catalog, opencode-go subscription meters/activity, nominal cost estimates vs Go per-model caps, and effective subagent roles; then propose quota-aware model/thinking assignments and generate pi virtual-model router extensions with per-role fallback chains. Use when tuning which model each role runs, checking Go quota burn, or wiring fallback chains.",
+        "digestMode": "manual",
+        "needsWorkspace": false,
+        "extraFiles": [
+          "model-tune.mjs"
+        ]
+      }
+    },
+    {
       "id": "petbox",
       "kind": "skill",
       "version": "1",
