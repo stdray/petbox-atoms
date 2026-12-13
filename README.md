@@ -45,6 +45,19 @@ npx petbox-wire profile show minimal
 npx petbox-wire apply --profile minimal
 ```
 
+**Profiles are not pulled into place.** `catalog pull` clones a catalog and indexes its `skills/`;
+`profiles/*.json` here are EXAMPLE manifests living inside the clone, and the profile loader only
+looks at `~/.petbox/profiles/<name>.json` and (for an overlay catalog) `<overlay>/profiles/<name>.json`.
+So either copy one over:
+
+```bash
+cp ~/.petbox/catalogs/public/profiles/minimal.json ~/.petbox/profiles/minimal.json
+npx petbox-wire profile show minimal
+```
+
+…or pull your own catalog with `--overlay`, in which case its `profiles/` land in
+`~/.petbox/overlay/profiles/` — a location the loader already searches, with no copying.
+
 Layer precedence, lowest first: the kit bundled in `petbox-wire` → public catalog → overlay →
 `~/.petbox/atoms`. An absent layer has no opinion; a present-but-broken one (unreadable or invalid
 `atoms.json`) fails loudly, naming the file.
