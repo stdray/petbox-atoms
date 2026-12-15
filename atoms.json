@@ -21,7 +21,7 @@
       "id": "petbox",
       "kind": "skill",
       "version": "1",
-      "cost": 1746,
+      "cost": 1742,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox/SKILL.md",
@@ -129,7 +129,7 @@
       "id": "petbox-write-economy",
       "kind": "skill",
       "version": "1",
-      "cost": 1691,
+      "cost": 1686,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-write-economy/SKILL.md",
