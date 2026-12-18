@@ -4,7 +4,7 @@
       "id": "model-tuning",
       "kind": "skill",
       "version": "1",
-      "cost": 1316,
+      "cost": 1945,
       "depends_on": [],
       "payload": {
         "path": "skills/model-tuning/SKILL.md",
