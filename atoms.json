@@ -86,11 +86,11 @@
       "id": "petbox-node-authoring",
       "kind": "skill",
       "version": "1",
-      "cost": 3374,
+      "cost": 3373,
       "depends_on": [],
       "payload": {
         "path": "skills/petbox-node-authoring/SKILL.md",
-        "description": "How to structure the BODY of a {{PROJECT}} node or comment so a person reads it, not an agent. Use before writing any node/comment body longer than a couple of lines, and before reaching for a diagram. The formatting conventions, the callout syntax, and the actual test for whether a diagram earns its place all live in the skill body — open it before writing, don't answer from this description alone. Ships a zero-dependency validator to self-check a draft body before you write it. The same authoring rules also cover a standalone explainer/cheatsheet PAGE rendered to one HTML file (see the standalone-page subsection in (f)) — use it when the ask is \"make a page/explainer/preview\" rather than a board artifact.",
+        "description": "How to structure the BODY of a PetBox node or comment so a person reads it, not an agent. Use before writing any node/comment body longer than a couple of lines, and before reaching for a diagram. The formatting conventions, the callout syntax, and the actual test for whether a diagram earns its place all live in the skill body — open it before writing, don't answer from this description alone. Ships a zero-dependency validator to self-check a draft body before you write it. The same authoring rules also cover a standalone explainer/cheatsheet PAGE rendered to one HTML file (see the standalone-page subsection in (f)) — use it when the ask is \"make a page/explainer/preview\" rather than a board artifact.",
         "digestMode": "auto",
         "needsWorkspace": false,
         "extraFiles": [
